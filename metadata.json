@@ -1,0 +1,6 @@
+{
+  "name": "MTH1W Exponent Lab",
+  "description": "Interactive Grade 9 Ontario Mathematics (MTH1W) visualizer for exploring exponent laws, expanded forms, simplified expressions, interactive exponential graphs, common mistakes, and practice problems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
